@@ -1,0 +1,15 @@
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# FFmpeg binary (third-party, ~200 MB — download separately)
+ffmpeg.exe
+ffmpeg
